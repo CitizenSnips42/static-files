@@ -1,20 +1,14 @@
 {
  "format": 1,
  "product": "llmapp",
- "sequence": 2026121601,
- "published": "2026-12-16",
- "assets": "https://github.com/CitizenSnips42/static-files/releases/download/d3-0.17.0/",
- "catalog": {
-  "version": 5,
-  "file": "catalog-5.json",
-  "sha256": "c3d7e02b0c847d17ce25f6b2b6191a9881402c634be58cdc9c3fd6027945aadc",
-  "size": 350660
- },
+ "sequence": 2026121901,
+ "published": "2026-12-19",
+ "assets": "https://github.com/CitizenSnips42/static-files/releases/download/d3-0.18.0/",
  "app": {
-  "version": "0.17.0",
-  "minFrom": "0.16.1",
-  "file": "app-0.17.0.tar.gz",
-  "sha256": "7f46a2fe001b55d5246b5dd0e4b01b6f2bb8f27853e3a2aae685b95af7dd383c",
-  "size": 362459783
+  "version": "0.18.0",
+  "minFrom": "0.17.0",
+  "file": "app-0.18.0.tar.gz",
+  "sha256": "9603aad1ce65222bcc873614d24b91f777abf0af1a29f943a80a6adae7a84671",
+  "size": 405827492
  }
 }
